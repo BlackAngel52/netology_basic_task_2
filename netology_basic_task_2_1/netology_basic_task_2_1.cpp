@@ -6,7 +6,7 @@ class Calculator
     double num1{};
     double num2{};
 
-
+public:
     double add()
     {
         return num1 + num2;
@@ -64,7 +64,6 @@ class Calculator
         }
 
     }
-public:
     Calculator(double a, double b)
     {
         if (this->set_num1(a) == false || this -> set_num2(b) == false) 
